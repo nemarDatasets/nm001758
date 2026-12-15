@@ -1,4 +1,10 @@
 {
-  "Name": "Body image and implicit interoception dataset",
-  "status": "ok"
+  "dataset_id": "nm001758",
+  "dataset_title": "Body image and implicit interoception dataset",
+  "n_subjects": 29,
+  "recording_hours": 5.960905555555555,
+  "builder": "cure102-s5",
+  "source_doi": "10.25411/aru.13296314",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0"
 }

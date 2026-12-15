@@ -1,0 +1,11 @@
+{
+  "Name": "neuralreport",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "cure102-s5",
+      "Version": "1.0.0"
+    }
+  ]
+}
