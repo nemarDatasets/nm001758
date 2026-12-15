@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jennifer Todd": {},
+    "Jane Aspell": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25411/aru.13296314",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2021.07.006",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001758",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001758",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Body image and implicit interoception dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "780 MB (30 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG, ECG and electrogastrography (EGG) recordings from 29 participants who took part in a study of body image and implicit interoception. The data support analyses of heartbeat evoked potentials and gastric-alpha phase-amplitude coupling during body image questionnaire conditions. This is a BIDS conversion of the Anglia Ruskin University Figshare dataset.",
+  "methods_description": "EEG (32 channels) and 6 EGG channels were recorded at 500 Hz, 16-bit, with BrainVision Recorder 1.21 and no filtering or preprocessing. Each participant has a single run of the body image task. Ethics approval was obtained from Anglia Ruskin University.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "electrogastrography"
+    },
+    {
+      "term": "Interoception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065812"
+    },
+    {
+      "term": "Body Image",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
+    },
+    {
+      "term": "heartbeat evoked potential"
+    },
+    {
+      "term": "gastric-alpha phase-amplitude coupling"
+    }
+  ],
+  "source_hash": "d9d100cf8c1a32de9a1b02e210e484553be289785dc5e4ac24a5397e628db729"
+}
