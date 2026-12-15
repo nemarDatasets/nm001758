@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier from source file name"
+  },
+  "age": {
+    "Description": "Age not provided in public record"
+  },
+  "sex": {
+    "Description": "Sex not provided in public record"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Name": "Body image and implicit interoception dataset",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jennifer Todd",
+    "Jane Aspell"
+  ],
+  "HowToAcknowledge": "Please cite Todd J., Aspell J. Body image and implicit interoception dataset. https://doi.org/10.25411/aru.13296314 and the associated paper https://doi.org/10.1016/j.cortex.2021.07.006",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2021.07.006",
+    "https://doi.org/10.25411/aru.13296314"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25411/aru.13296314",
+      "URL": "https://doi.org/10.25411/aru.13296314",
+      "Version": "2"
+    }
+  ],
+  "EthicsApprovals": [
+    "Prior to data collection, ethics approval was obtained from relevant ethics committee at Anglia Ruskin University (approval code: FST/FREP/17/75)."
+  ],
+  "Version": "1.0.0"
+}

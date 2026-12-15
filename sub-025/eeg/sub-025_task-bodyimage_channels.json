@@ -1,0 +1,14 @@
+{
+  "name": {
+    "Description": "Channel name"
+  },
+  "type": {
+    "Description": "Channel type"
+  },
+  "units": {
+    "Description": "Units"
+  },
+  "status": {
+    "Description": "Status"
+  }
+}
