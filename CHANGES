@@ -1,3 +1,6 @@
+1.0.2 2026-12-18
+  - Documented exact channel mapping (32 EEG + 6 EGG1-EGG6 as MISC; no ECG channel in release) in README.
+
 1.0.1 2026-12-16
   - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
 

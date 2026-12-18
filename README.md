@@ -24,3 +24,7 @@ Ethics: "Prior to data collection, ethics approval was obtained from relevant et
 License: CC-BY-4.0 as per source record https://aru.figshare.com/articles/dataset/Body_image_and_implicit_interoception_dataset/13296314/1.
 
 Source citation: Versioned DOI https://doi.org/10.25411/aru.13296314 version 2, title "Body image and implicit interoception dataset", authors Jennifer Todd and Jane Aspell, published 2021-04-14.
+
+
+## Channel Mapping & Release Scope
+Each recording in this release contains 32 EEG channels (`Fp1`–`PO10`, typed `EEG`) and 6 electrogastrography channels (`EGG1`–`EGG6`, typed `MISC` in `channels.tsv`). No ECG channel is present in these converted recordings (ECG was not included in this release).
