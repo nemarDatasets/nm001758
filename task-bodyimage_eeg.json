@@ -3,7 +3,7 @@
   "TaskDescription": "Implicit interoception task assessing body image and bodily self-consciousness via EEG (heartbeat evoked potentials) and electrogastrography (gastric-alpha coupling) as in Todd & Aspell 2021 Cortex",
   "SamplingFrequency": 500,
   "PowerLineFrequency": 50,
-  "EEGReference": "FCz or average? Source does not specify; recorded with BrainVision Recorder, reference unspecified in header",
+  "EEGReference": "Not specified in source record; BrainVision header gives no reference channel",
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous"
 }

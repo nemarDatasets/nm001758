@@ -31,6 +31,9 @@ O1	EEG	uV	good
 Oz	EEG	uV	good
 O2	EEG	uV	good
 PO10	EEG	uV	good
+ECGPos	ECG	uV	n/a
+ECGNeg	ECG	uV	n/a
+ECGGrnd	ECG	uV	n/a
 EGG1	MISC	uV	good
 EGG2	MISC	uV	good
 EGG3	MISC	uV	good

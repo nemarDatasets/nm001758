@@ -1,3 +1,9 @@
+1.0.4	2026-12-20
+	- README.md: File Organization rewritten to match the files on disk (no run-01 in filenames, no per-recording _eeg.json, _events.tsv or _scans.tsv); added an Events section stating that the .vmrk markers contain no stimulus codes, so no events.tsv is provided; documented 5.9609 recording hours, 29 recordings and 38 channels per recording with the sub-037 exception (41 channels including 3 ECG).
+	- sub-037/eeg/sub-037_task-bodyimage_channels.tsv: added ECGPos, ECGNeg and ECGGrnd (type ECG) to match the 41-channel BrainVision header.
+	- task-bodyimage_eeg.json: EEGReference set to a factual statement instead of an open question.
+	- dataset_description.json: Version 1.0.4.
+
 1.0.3	2026-12-20
 	- Replaced abridged LICENSE with full official CC-BY-4.0 legal text, reconciled README.md (removed ECG from header summary to match channel contents, updated version 2 link, added File Organization section), aligned dataset_description.json Version with CHANGES, and formatted CHANGES headers with tabs.
 
