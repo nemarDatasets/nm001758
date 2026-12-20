@@ -1,9 +1,11 @@
-1.0.2 2026-12-18
-  - Documented exact channel mapping (32 EEG + 6 EGG1-EGG6 as MISC; no ECG channel in release) in README.
+1.0.3	2026-12-20
+	- Replaced abridged LICENSE with full official CC-BY-4.0 legal text, reconciled README.md (removed ECG from header summary to match channel contents, updated version 2 link, added File Organization section), aligned dataset_description.json Version with CHANGES, and formatted CHANGES headers with tabs.
 
-1.0.1 2026-12-16
-  - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
+1.0.2	2026-12-18
+	- Documented exact channel mapping (32 EEG + 6 EGG1-EGG6 as MISC; no ECG channel in release) in README.md.
 
-1.0.0 2026-12-15
-  - Initial BIDS release of Body image and implicit interoception dataset, 29 participants with EEG, CC-BY-4.0, source DOI 10.25411/aru.13296314 v2.
-  - Fix missing mandatory 4-file derivatives/neuralreport/ (README.md, dataset_description.json, report.html, summary.json)
+1.0.1	2026-12-16
+	- Regenerated 4-file derivatives/neuralreport/ bundle in regular Git.
+
+1.0.0	2026-12-15
+	- Initial BIDS release of Body image and implicit interoception dataset (29 participants with BrainVision EEG/EGG recordings, CC-BY-4.0, source DOI 10.25411/aru.13296314 v2).
