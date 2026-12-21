@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001758-blue)](https://doi.org/10.82901/nemar.nm001758)
+
 # Body image and implicit interoception dataset
 
 Body image and implicit interoception dataset (raw EEG and EGG)
