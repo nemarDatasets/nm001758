@@ -22,5 +22,6 @@
   "EthicsApprovals": [
     "Prior to data collection, ethics approval was obtained from relevant ethics committee at Anglia Ruskin University (approval code: FST/FREP/17/75)."
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.4",
+  "DatasetDOI": "10.82901/nemar.nm001758"
 }
