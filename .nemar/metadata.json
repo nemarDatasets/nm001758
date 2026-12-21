@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Body image and implicit interoception dataset",
-  "description": "Raw EEG and electrogastrography (EGG) recordings from 29 participants in a study linking body image to implicit interoception. The data support analysis of heartbeat evoked potentials and gastric-alpha phase-amplitude coupling during body image questionnaire conditions. Recordings include 32 EEG channels and 6 EGG channels sampled at 500 Hz, with one participant also having ECG channels. This is a BIDS conversion of the Anglia Ruskin University Figshare dataset.",
-  "methods_description": "EEG was recorded with BrainVision Recorder 1.21 using 32 actiCAP channels and 6 EGG channels at 500 Hz, 16-bit, with no filtering or preprocessing applied. Each participant has one continuous recording in a single session. One participant (sub-037) also has 3 ECG channels.",
+  "description": "Raw EEG and electrogastrography (EGG) recordings from 29 participants collected to study the relationship between body image and implicit interoception. The data support analyses of heartbeat evoked potentials and gastric-alpha phase-amplitude coupling during body image questionnaire conditions. Recordings include 32 EEG channels and 6 EGG channels sampled at 500 Hz, converted to BIDS from the original Figshare deposit.",
+  "methods_description": "Continuous BrainVision recordings at 500 Hz (16-bit) with 32 EEG channels and 6 EGG channels, acquired with BrainVision Recorder 1.21 and no filtering or preprocessing at source. One recording per participant in a single session. One participant also has 3 ECG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8adb17be15c377bef8a13b05107130a4a2c80489fd08c31762b5b2f556b6ff6f"
+  "source_hash": "67556beee8ef2fcd580d73ef2d5d33bbd2af7ba883bb44c15ff299f65d99bec7"
 }
